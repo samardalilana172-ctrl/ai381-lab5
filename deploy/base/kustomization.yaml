@@ -11,4 +11,4 @@ resources:
 images:
   - name: churn-api
     newName: ghcr.io/samardalilana172-ctrl/ai381-lab5
-    newTag: 19543d5
+    newTag: this-tag-does-not-exist
