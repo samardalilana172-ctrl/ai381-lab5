@@ -11,4 +11,4 @@ resources:
 images:
   - name: churn-api
     newName: ghcr.io/samardalilana172-ctrl/ai381-lab5
-    newTag: 74bc669
+    newTag: 19543d5
